@@ -179,7 +179,7 @@ export async function POST(req: Request) {
     ok: Boolean(payload),
     lockAt: null,
   };
-  if (existing) await coll.updateOne({ _id: ID }, { $set: next });
+  if (existing) await coll.updateOne({ _id: ID as any }, { $set: next });
   else await coll.insertOne({ _id: ID as any, ...next, createdAt: new Date() });
   return NextResponse.json({ ok: true, seeded: Boolean(payload) }, { headers: { 'cache-control': 'no-store' } });
 }
