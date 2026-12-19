@@ -12,5 +12,13 @@
       "path": "/api/cron/standup",
       "schedule": "30 5 * * *"
     }
-  ]
+  ],
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "schedules": {
+    "widget-stock": {
+      "schedule": "*/15 * * * *",
+      "path": "/api/cron/stock",
+      "requestMethod": "GET"
+    }
+  }
 }
