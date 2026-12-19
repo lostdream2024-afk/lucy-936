@@ -11,10 +11,6 @@
     {
       "path": "/api/cron/standup",
       "schedule": "30 5 * * *"
-    },
-    {
-      "path": "/api/cron/stock",
-      "schedule": "*/10 * * * *"
     }
   ]
 }
